@@ -146,3 +146,8 @@ To start the Flask server locally, run the following command from the project ro
 
 ```bash
 flask --app api/index.py run --port 5000
+```
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
