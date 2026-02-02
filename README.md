@@ -129,6 +129,8 @@ GEMINI_API_KEY=AIzaSyXXXXXXXXXXXX
 SUPABASE_URL=https://xxxx.supabase.co
 SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOi...
 
+```
+
 ## 📦 Install Dependencies
 
 Make sure you have **Python 3.10+** installed.
